@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, isActive FROM examTemplates;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user VyqJZjszau11c9D.ea267337fae1 --database DNmvNJCczq8eBP8uKhF2QF --execute SELECT id, name, isActive FROM examTemplates;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Modelo de Laudo Radiológico Odontológico Genérico",
+      "isActive": "0"
+    },
+    {
+      "id": "2",
+      "name": "Modelo Genérico de Laudo Radiográfico Odontológico",
+      "isActive": "0"
+    },
+    {
+      "id": "30001",
+      "name": "Modelo de Laudo Radiológico Odontológico Genérico",
+      "isActive": "0"
+    },
+    {
+      "id": "30002",
+      "name": "Laudo Radiográfico Odontológico Genérico",
+      "isActive": "0"
+    },
+    {
+      "id": "60001",
+      "name": "PIXEL REGIÃO",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tisActive\n1\tModelo de Laudo Radiológico Odontológico Genérico\t0\n2\tModelo Genérico de Laudo Radiográfico Odontológico\t0\n30001\tModelo de Laudo Radiológico Odontológico Genérico\t0\n30002\tLaudo Radiográfico Odontológico Genérico\t0\n60001\tPIXEL REGIÃO\t1\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

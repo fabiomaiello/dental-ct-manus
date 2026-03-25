@@ -1,0 +1,91 @@
+{
+  "query": "SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'examTemplates' ORDER BY ORDINAL_POSITION;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user VyqJZjszau11c9D.ea267337fae1 --database DNmvNJCczq8eBP8uKhF2QF --execute SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'examTemplates' ORDER BY ORDINAL_POSITION;",
+  "rows": [
+    {
+      "COLUMN_NAME": "id"
+    },
+    {
+      "COLUMN_NAME": "userId"
+    },
+    {
+      "COLUMN_NAME": "name"
+    },
+    {
+      "COLUMN_NAME": "description"
+    },
+    {
+      "COLUMN_NAME": "examType"
+    },
+    {
+      "COLUMN_NAME": "anatomicalRegion"
+    },
+    {
+      "COLUMN_NAME": "referenceImages"
+    },
+    {
+      "COLUMN_NAME": "reportStructure"
+    },
+    {
+      "COLUMN_NAME": "aiInstructions"
+    },
+    {
+      "COLUMN_NAME": "checklist"
+    },
+    {
+      "COLUMN_NAME": "sampleReport"
+    },
+    {
+      "COLUMN_NAME": "terminology"
+    },
+    {
+      "COLUMN_NAME": "isPublic"
+    },
+    {
+      "COLUMN_NAME": "isActive"
+    },
+    {
+      "COLUMN_NAME": "createdAt"
+    },
+    {
+      "COLUMN_NAME": "updatedAt"
+    },
+    {
+      "COLUMN_NAME": "specialties"
+    },
+    {
+      "COLUMN_NAME": "templatePdfUrl"
+    },
+    {
+      "COLUMN_NAME": "logoUrl"
+    },
+    {
+      "COLUMN_NAME": "clinicName"
+    },
+    {
+      "COLUMN_NAME": "clinicAddress"
+    },
+    {
+      "COLUMN_NAME": "clinicPhone"
+    },
+    {
+      "COLUMN_NAME": "clinicEmail"
+    },
+    {
+      "COLUMN_NAME": "radiologistCro"
+    },
+    {
+      "COLUMN_NAME": "radiologistName"
+    },
+    {
+      "COLUMN_NAME": "footerText"
+    },
+    {
+      "COLUMN_NAME": "themeColors"
+    }
+  ],
+  "messages": [],
+  "stdout": "COLUMN_NAME\nid\nuserId\nname\ndescription\nexamType\nanatomicalRegion\nreferenceImages\nreportStructure\naiInstructions\nchecklist\nsampleReport\nterminology\nisPublic\nisActive\ncreatedAt\nupdatedAt\nspecialties\ntemplatePdfUrl\nlogoUrl\nclinicName\nclinicAddress\nclinicPhone\nclinicEmail\nradiologistCro\nradiologistName\nfooterText\nthemeColors\n",
+  "stderr": "",
+  "execution_time_ms": 69
+}

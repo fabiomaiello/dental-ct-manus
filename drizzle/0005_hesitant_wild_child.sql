@@ -1,0 +1,1 @@
+ALTER TABLE `findings` MODIFY COLUMN `category` enum('lesion','fracture','crack','bone_loss','cyst','periapical','impaction','resorption','calcification','missing_tooth','other') NOT NULL;

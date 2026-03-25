@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773149782697,
+      "tag": "0000_safe_longshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773150018686,
+      "tag": "0001_fantastic_wendell_vaughn",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773151479120,
+      "tag": "0002_breezy_giant_girl",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1773156868149,
+      "tag": "0003_typical_maggott",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1773193315554,
+      "tag": "0004_sticky_mongu",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1773258625891,
+      "tag": "0005_hesitant_wild_child",
+      "breakpoints": true
+    }
+  ]
+}

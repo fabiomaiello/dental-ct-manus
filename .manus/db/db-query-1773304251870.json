@@ -1,0 +1,40 @@
+{
+  "query": "SELECT id, patientName, sliceCount, volumeMetadata FROM studies ORDER BY id DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user VyqJZjszau11c9D.ea267337fae1 --database DNmvNJCczq8eBP8uKhF2QF --execute SELECT id, patientName, sliceCount, volumeMetadata FROM studies ORDER BY id DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "210001",
+      "patientName": "SANTOS PEREIRA MARLUCE",
+      "sliceCount": "92",
+      "volumeMetadata": "{\"cols\": 705, \"depth\": 92, \"pixelSpacing\": [0.125, 0.125], \"rescaleIntercept\": 0, \"rescaleSlope\": 1, \"rows\": 705, \"sliceThickness\": 0.125, \"windowCenter\": 8738.58, \"windowWidth\": 29956.4}"
+    },
+    {
+      "id": "180003",
+      "patientName": "SANTOS PEREIRA MARLUCE",
+      "sliceCount": "92",
+      "volumeMetadata": "{\"depth\": 92, \"height\": 512, \"width\": 512}"
+    },
+    {
+      "id": "180002",
+      "patientName": "SANTOS PEREIRA MARLUCE",
+      "sliceCount": "92",
+      "volumeMetadata": "{\"depth\": 92, \"height\": 512, \"width\": 512}"
+    },
+    {
+      "id": "180001",
+      "patientName": "SANTOS PEREIRA MARLUCE",
+      "sliceCount": "92",
+      "volumeMetadata": "{\"depth\": 92, \"height\": 512, \"width\": 512}"
+    },
+    {
+      "id": "150002",
+      "patientName": "SANTOS PEREIRA MARLUCE",
+      "sliceCount": "92",
+      "volumeMetadata": "{\"depth\": 92, \"height\": 512, \"width\": 512}"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientName\tsliceCount\tvolumeMetadata\n210001\tSANTOS PEREIRA MARLUCE\t92\t{\"cols\": 705, \"depth\": 92, \"pixelSpacing\": [0.125, 0.125], \"rescaleIntercept\": 0, \"rescaleSlope\": 1, \"rows\": 705, \"sliceThickness\": 0.125, \"windowCenter\": 8738.58, \"windowWidth\": 29956.4}\n180003\tSANTOS PEREIRA MARLUCE\t92\t{\"depth\": 92, \"height\": 512, \"width\": 512}\n180002\tSANTOS PEREIRA MARLUCE\t92\t{\"depth\": 92, \"height\": 512, \"width\": 512}\n180001\tSANTOS PEREIRA MARLUCE\t92\t{\"depth\": 92, \"height\": 512, \"width\": 512}\n150002\tSANTOS PEREIRA MARLUCE\t92\t{\"depth\": 92, \"height\": 512, \"width\": 512}\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}
