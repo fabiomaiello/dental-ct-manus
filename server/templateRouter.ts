@@ -291,5 +291,4 @@ Retorne um JSON com:
           suggestions,
         };
       }),
-  }),
 });
